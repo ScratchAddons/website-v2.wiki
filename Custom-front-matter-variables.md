@@ -1,0 +1,49 @@
+Other than [the front matter variables implemented in Hugo](https://gohugo.io/content-management/front-matter/), here are some other variables that you can use on this repository.
+
+## General
+
+Variables in this section are available in all pages.
+
+### `no_analytics`
+
+Disables analytics if it is set to `true`.
+
+#### Example
+
+```yaml
+no_analytics: true
+```
+
+### `robots_tag`
+
+Sets the value of the robots meta tag. No robots meta tag will be included if it is not defined.
+
+#### Example
+
+```yaml
+robots_tag: noindex
+```
+
+This will result this robots meta tag.
+
+```html
+<meta name="robots" content='noindex' />
+```
+
+## Docs only
+
+### `section_site_name`
+
+Defines the i18n key that is going to be used as the site name for the section.
+
+#### Example
+
+```yaml
+robots_tag: Docs.SectionSiteName
+```
+
+This will set the site name to "Scratch Addons Docs," as defined on the i18n string files.
+
+### `toc_root`
+
+Defines the root for the docs navigation. Currently only one page uses it, and may be deprecated soon.
