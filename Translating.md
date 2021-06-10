@@ -15,8 +15,8 @@ There are various resources that you can translate on Transifex. The current kin
 - HTML, front matter (`html-front`)
 - Markdown (`markdown`)¹²
 
-¹ This kind is separated into multiple resources.
-² This kind is now paused for now due to bugs.
+¹ This kind is separated into multiple resources.  
+² This kind is now paused for now due to bugs with Transifex.
 
 For more information, read [i18n repository files](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files).
 
