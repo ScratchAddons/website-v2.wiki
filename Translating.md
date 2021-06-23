@@ -13,10 +13,9 @@ There are various resources that you can translate on Transifex. The current kin
 - Hugo i18n strings (`hugo-i18n`)
 - HTML, content (`html-content`)¹
 - HTML, front matter (`html-front`)
-- Markdown (`markdown`)¹²
+- Markdown (`markdown`)¹
 
 ¹ This kind is separated into multiple resources.  
-² This kind is now paused for now due to bugs with Transifex.
 
 For more information, read [i18n repository files](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files).
 
@@ -25,7 +24,7 @@ For more information, read [i18n repository files](https://github.com/ScratchAdd
 The threshold of the resources are listed below. Reaching these thresholds warrants a update on the i18n repository.
 
 - HTML and Markdown files: 100% translated
-The whole resource must be translated before it is updated. If a resource is updated to add more strings, it will wait until it is completely translated before it gets updated again. No deletions are happening here.
+The whole resource must be translated before it is updated. If a resource is updated, it will wait until it is completely translated before it gets updated on the website. No deletions are happening here.
 
 - Other files (YAML files, etc.): 0% translated
 The whole resource will always be updated when it is changed on Transifex. If the strings haven't been translated, it will use the English one.
@@ -48,7 +47,22 @@ The priority of these translations are listed below. Keep in mind that this is j
 
 ## Notes and warnings
 
-1. Unlike the extension counterpart, the translation of the website is quite lenient and flexible, so there's no need to rush.
+### General
+
+1. Unlike the extension counterpart, the translation of the website is quite lenient and flexible, so there's no need to rush. Start, stop, and continue at any time.
 2. Make sure to not miss any tags. I recommend you copy the tags, then translating it. This will ensure that it will be displayed correctly.
-3. It is recommended to sort by priority and do it from the highest.
+3. It is recommended to sort by priority and do it from the highest. Also, use the search feature.
+4. Be comfortable with Markdown. Other than the Markdown resources, Markdown could be used in other parts/resources. Here are some resources that you can take a look.
+   - [Markdown Guide](https://www.markdownguide.org/)
+   - [Markdown Tutorial](https://www.markdowntutorial.com/)
+   - [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)
 4. Any big changes will be announced through Transifex.
+
+### Documentation
+
+The Documentation is probably the largest section to translate on the whole website, yet only select people read it. So, if you are quite ambitious and think you have enough time and effort to translate Scratch Addons, you can go ahead and translate it. But, there are more things that you need to know before translating it.
+
+1. Try to finish other resources before go ahead and translate it.
+1. Familiarity with Markdown and the Scratch Addons extension is required, so be familiar with it.
+2. Content may change at any time, with or without warning.
+3. Remember, there is no need to rush! Start, stop, and continue at any time.
