@@ -1,7 +1,7 @@
 This is the strucutre of the changelog data.
 
 ## `Version`
-The version of the release. Must be `vx.x.x`.
+The version of the release. Must be in form of `vx.x.x`.
 
 ## `Index`
 The number of the release in chronological order, where the first is 0.
@@ -10,10 +10,10 @@ The number of the release in chronological order, where the first is 0.
 The Git tag of the release in https://github.com/ScratchAddons/ScratchAddons
 
 ## `Name`
-The name of the release. May different compared to `Version` and `Tag`
+The name of the release. May different compared to `Version` and `Tag`.
 
 ## `Date`
-The date of the release. Must be `2021-12-31`
+The date of the release. Must be in form of `2021-12-31`.
 
 ## `Status`
 The status of the release. Can be `Released`, `Yanked`, or `Pre-released` Currently only `Yanked` will have effect on the page.
