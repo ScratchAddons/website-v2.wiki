@@ -62,7 +62,7 @@ The priority of these translations are listed below. Keep in mind that this is j
 
 The Documentation is probably the largest section to translate on the whole website, yet only select people read it. So, if you are quite ambitious and think you have enough time and effort to translate Scratch Addons, you can go ahead and translate it. But, there are more things that you need to know before translating it.
 
-1. Try to finish other resources before go ahead and translate it.
-1. Familiarity with Markdown and the Scratch Addons extension is required, so be familiar with it.
-2. Content may change at any time, with or without warning.
-3. Remember, there is no need to rush! Start, stop, and continue at any time.
+1. Try to finish other resources before translating it.
+2. Familiarity with Markdown and the Scratch Addons extension is required.
+3. Content may change at any time, with or without warning.
+4. Remember, there is no need to rush! Start, stop, and continue at any time.
