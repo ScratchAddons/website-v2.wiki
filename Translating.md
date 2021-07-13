@@ -23,10 +23,10 @@ For more information, read [i18n repository files](https://github.com/ScratchAdd
 
 The threshold of the resources are listed below. Reaching these thresholds warrants a update on the i18n repository.
 
-- HTML and Markdown files: 100% translated
+- HTML and Markdown files: 100% translated  
 The whole resource must be translated before it is updated. If a resource is updated, it will wait until it is completely translated before it gets updated on the website. No deletions are happening here.
 
-- Other files (YAML files, etc.): 0% translated
+- Other files (YAML files, etc.): 0% translated  
 The whole resource will always be updated when it is changed on Transifex. If the strings haven't been translated, it will use the English one.
 
 ### Priority
