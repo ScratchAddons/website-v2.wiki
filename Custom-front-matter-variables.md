@@ -47,3 +47,19 @@ This will set the site name to "Scratch Addons Docs," as defined on the i18n str
 ### `toc_root`
 
 Defines the root for the docs navigation. Currently only one page uses it, and may be deprecated soon.
+
+### `toc_title`
+
+Defines the title shown on the docs navigation.
+
+### `h1_title`
+
+Defines the title shown on the heading of the page. May contain Markdown.
+
+#### Example
+
+http://scratchaddons.com/docs/reference/addon-api/addon.self/ has the value shown below.
+
+```yaml
+h1_title: "`h1_title`"
+```
