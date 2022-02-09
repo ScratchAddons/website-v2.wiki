@@ -39,7 +39,7 @@ Defines the i18n key that is going to be used as the site name for the section.
 #### Example
 
 ```yaml
-robots_tag: Docs.SectionSiteName
+section_site_name: Docs.SectionSiteName
 ```
 
 This will set the site name to "Scratch Addons Docs," as defined on the i18n string files.
