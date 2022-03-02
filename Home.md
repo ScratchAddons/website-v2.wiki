@@ -4,7 +4,10 @@ Welcome! This wiki includes useful information the website.
 
 - [Themes](../Themes)
 - [Changelog data structure](../Changelog-data-structure)
-- [Custom front matter variables](../Custom-front-matter-variables)
+- Specific Hugo changes
+  - [Custom front matter variables](../Custom-front-matter-variables)
+- Blog
+  - [Creating a blog post](../Creating-a-blog-post)
 - Internationalization/Localization/Translation (i18n)
   - [Translating](../Translating)
   - [i18n repository files](../i18n-repository-files)
