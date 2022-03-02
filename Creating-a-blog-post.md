@@ -17,7 +17,7 @@ author: ScratchCat
 ---
 ```
 
-- `title`: The title of the post. It could be different than the file name. This will be displayed on the header.
+- `title`: The title of the post. It could be different from the file name. This will be displayed on the header.
 - `description`: The description of the post. Appears on the index and Google searches.
 - `date`: The date of the post. Date created is recommended. Uses ISO 8601.
 - `author`: The author of the post.
