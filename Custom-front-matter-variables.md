@@ -61,5 +61,5 @@ Defines the title shown on the heading of the page. May contain Markdown.
 http://scratchaddons.com/docs/reference/addon-api/addon.self/ has the value shown below.
 
 ```yaml
-h1_title: "`h1_title`"
+h1_title: "`addon.self`"
 ```
