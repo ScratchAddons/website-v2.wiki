@@ -1,4 +1,4 @@
-Welcome! This wiki includes useful information the website. 
+Welcome! This wiki includes useful information for the website. 
 
 ## Table of contents
 
