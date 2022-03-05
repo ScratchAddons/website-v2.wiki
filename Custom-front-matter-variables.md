@@ -30,7 +30,15 @@ This will result this robots meta tag.
 <meta name="robots" content='noindex' />
 ```
 
+### `cover_image`
+
+Sets the image for `og:image` meta tag. For blog posts, it would also set the cover image for the article.
+
+### `cover_image_alt`
+
 ## Docs only
+
+Sets the image for `og:image:alt` meta tag. For blog posts, it would also set the alternate text of the cover image for the article.
 
 ### `section_site_name`
 
