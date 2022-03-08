@@ -1,17 +1,5 @@
 This page documents the explanation for the files on [the i18n repository](https://github.com/ScratchAddons/website-v2).
 
-### Table of contents
-
-- [Directory tree](#directory-tree)
-- [Files explanation](#files-explanation)
-  - [Hugo i18n strings (`hugo-i18n`)](#hugo-i18n-strings-hugo-i18n)
-  - [HTML, content (`html-content`)](#html-content-html-content)
-  - [HTML, content (static) (`static-html-content`)](#html-content-static-static-html-content)
-  - [HTML, front matter (`html-front`)](#html-front-matter-html-front)
-  - [Markdown (`markdown`)](#markdown-markdown)
-  - [Front matter (static) (`static-front`)](#front-matter-static-static-front)
-  - [Addons data (`addons-data`)](#addons-data-addons-data)
-
 ## Directory tree
 
 ```
