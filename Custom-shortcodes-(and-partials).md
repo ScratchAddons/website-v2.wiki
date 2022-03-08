@@ -53,7 +53,7 @@ _Already translated: **Italian, Japanese, Portuguese, Slovenian and Spanish**. W
 {{< scss "assets/css/base.scss" >}}
 ```
 
-## Partials templates
+## Partial templates
 
 These can be used on layout pages and the shortcode itself.
 
