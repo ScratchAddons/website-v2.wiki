@@ -16,7 +16,7 @@ This page documents the explanation for the files on [the i18n repository](https
     └── 📜 static-front.yml       # Front matter (static)*
 ```
 
-\* These are not uploaded to Transifex.
+\* These are not uploaded to Transifex and only appear on the English folder (en).
 
 ## Files explanation
 
