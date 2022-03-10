@@ -30,7 +30,7 @@ This resource has `hugo-i18n` as the slug on Transifex, and the corresponding fi
 
 This folder includes resources for the content part of the HTML files (the bottom part). The front matter part (the top part) is included on the "HTML, front matter" resource.
 
-This resource has `html-content_file_path` as the slug pattern on Transifex, and the corresponding file path pattern is `html-content/file/path.md`. (For example, `html-content_welcome.html` is `html-content/welcome.html` in the repository.)
+This resource has `html-content_file_path` as the slug pattern on Transifex, and the corresponding file path pattern is `html-content/file/path.md`. (For example, `html-content_welcome` is `html-content/welcome.html` in the repository.)
 
 ### HTML, content (static) (`static-html-content`)
 
@@ -48,7 +48,7 @@ This resource has `html-front` as the slug on Transifex, and the corresponding f
 
 This folder includes resources for the Markdown files. The front matter can be translated within the same resource.
 
-This resource has `markdown_file_path` as the slug pattern on Transifex, and the corresponding file path pattern is `markdown/file/path.md`. (For example, `markdown_docs__index.md` is `markdown/docs/_index.md` in the repository.)
+This resource has `markdown_file_path` as the slug pattern on Transifex, and the corresponding file path pattern is `markdown/file/path.md`. (For example, `markdown_docs__index` is `markdown/docs/_index.md` in the repository.)
 
 ### Front matter (static) (`static-front`)
 
