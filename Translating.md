@@ -4,7 +4,7 @@ This page is written to let you know things related to translating the Scratch A
 
 All localization files are uploaded to https://github.com/ScratchAddons/website-i18n (later will be called **the i18n repository**), with translatable strings being uploaded to Transifex on https://www.transifex.com/scratch-addons/scratch-addons-website. All translations should be done on the given Transifex link. 
 
-The localized strings will be uploaded to the i18n repository, which then triggers the build workflow on https://github.com/ScratchAddons/website-v2 (later will be called **the Hugo repository**). These updates will be done at 00:00 GMT, with an offset of hours depending on traffic.
+The localized strings will be uploaded to the i18n repository, which then triggers the build workflow on https://github.com/ScratchAddons/website-v2 (later will be called **the Hugo repository**). These updates will be done at 00:30 GMT, with an offset of hours depending on traffic.
 
 ## Resources
 
@@ -14,6 +14,7 @@ There are various resources that you can translate on Transifex. The current kin
 - HTML, content (`html-content`)¹
 - HTML, front matter (`html-front`)
 - Markdown (`markdown`)¹
+- Contributor types (`contributor-types`)
 
 ¹ This kind is separated into multiple resources.  
 
@@ -21,13 +22,7 @@ For more information, read [i18n repository files](https://github.com/ScratchAdd
 
 ### Threshold
 
-The threshold of the resources are listed below. Reaching these thresholds warrants a update on the i18n repository.
-
-- HTML and Markdown files: 100% translated  
-The whole resource must be translated before it is updated. If a resource is updated, it will wait until it is completely translated before it gets updated on the website. No deletions are happening here.
-
-- Other files (YAML files, etc.): 0% translated  
-The whole resource will always be updated when it is changed on Transifex. If the strings haven't been translated, it will use the English one.
+The threshold of all of the resources are 0%. This means that the every resources will always be updated when it is changed on Transifex. If the strings haven't been translated, it will use the English one.
 
 ### Priority
 
@@ -44,6 +39,7 @@ The priority of these translations are listed below. Keep in mind that this is j
    HTML, front matter → others  
    Hugo i18n strings → others
 5. Markdown
+   Contributor types
 
 ## Notes and warnings
 
