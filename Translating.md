@@ -62,3 +62,15 @@ The Documentation is probably the largest section to translate on the whole webs
 2. Familiarity with Markdown and the Scratch Addons extension is required.
 3. Content may change at any time, with or without warning.
 4. Remember, there is no need to rush! Start, stop, and continue at any time.
+
+## Offsite resources
+
+1. Scratch Addons (the extension itself)
+
+   This is used for `addons-data`, which is used on [the addons page](https://scratchaddons.com/addons). To translate, read [the Joining the Localization Team](https://scratchaddons.com/docs/localization/joining-the-localization-team/).  
+   This will be manually updated on each Scratch Addons release.
+
+2. Giscus
+
+   This is used for the comments section of select pages. To translate, read [Adding localizations](https://github.com/giscus/giscus/blob/main/CONTRIBUTING.md#adding-localizations) on Giscus' CONTRIBUTING.md.  
+   If it is newly added, it will be included in the next site deployment.
