@@ -38,6 +38,16 @@ Sets the image for `og:image` meta tag. For blog posts, it would also set the co
 
 Sets the image for `og:image:alt` meta tag. For blog posts, it would also set the alternate text of the cover image for the article.
 
+### `disable_comments`
+
+Disable the comments if the layout has the comment section.
+
+#### Example
+
+```yaml
+disable_comments: true
+```
+
 ## Docs only
 
 ### `section_site_name`
