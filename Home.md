@@ -12,4 +12,7 @@ Welcome! This wiki includes useful information for the website.
 - Internationalization/Localization/Translation (i18n)
   - [Translating](Translating)
   - [i18n repository files](i18n-repository-files)
+  - [Adding new strings](Adding-new-strings)
+  - [Updating strings](Updating-strings)
+  - [Removing strings](Removing-strings)
 - [Integration status dashboard](Integration-status-dashboard)
