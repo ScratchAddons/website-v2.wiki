@@ -69,7 +69,7 @@ The website is using these off-site resources for it's translation, and it is li
 
 1. Scratch Addons (the extension itself)
 
-   This is used for `addons-data`, which is used on [the addons page](https://scratchaddons.com/addons). To translate, read [the Joining the Localization Team](https://scratchaddons.com/docs/localization/joining-the-localization-team/).  
+   This is used for `addons-data`, which is used on [the addons page](https://scratchaddons.com/addons). Indirectly, the translations are indirectly taken from [the Scratch Addons Extension project](https://www.transifex.com/scratch-addons/scratch-addons-website/dashboard/), so translation should be done there. 
    This will be manually updated on each Scratch Addons release.
 
 2. giscus
