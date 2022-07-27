@@ -16,3 +16,9 @@ Welcome! This wiki includes useful information for the website.
   - [Updating strings](Updating-strings)
   - [Removing strings](Removing-strings)
 - [Integration status dashboard](Integration-status-dashboard)
+
+## Repository network
+
+- [ScratchAddons/website-v2](https://github.com/ScratchAddons/website-v2)
+- [ScratchAddons/website-v2-script](https://github.com/ScratchAddons/website-v2-script)
+- [ScratchAddons/website-i18n](https://github.com/ScratchAddons/website-i18n)
