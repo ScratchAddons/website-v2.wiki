@@ -1,4 +1,4 @@
-This page documents the explanation for the files on [the i18n repository](https://github.com/ScratchAddons/website-v2).
+This page documents the explanation for the files on [the i18n repository](https://github.com/ScratchAddons/website-i18n).
 
 ## Directory tree
 
