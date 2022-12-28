@@ -10,17 +10,17 @@
 			</td>
 		</tr>
 		<tr align=center>
-			<td width=150px>
+			<td width=300px>
 				<b>Site Deployment</b>
 				<br>
-				<img src=https://img.shields.io/github/workflow/status/ScratchAddons/website-v2/Site%20Deployment?style=flat-square>
+				<img src=https://img.shields.io/github/actions/workflow/status/ScratchAddons/website-v2/deploy-test.yml?style=flat-square>
 			</td>
 			<td>↑<br>↑<br>↑<br>↑</td>
 			<td>↓<br>↓<br>↓<br>↓</td>
-			<td width=150px>
+			<td width=300px>
 				<b>Source Update</b>
 				<br>
-				<img src=https://img.shields.io/github/workflow/status/ScratchAddons/website-i18n/Source%20Upload?style=flat-square>
+				<img src=https://img.shields.io/github/actions/workflow/status/ScratchAddons/website-i18n/update-source.yml?style=flat-square>
 			</td>
 		</tr>
 		<tr align=center>
@@ -34,14 +34,21 @@
 			<td>
 				<b>Localization Update</b>
 				<br>
-				<img src=https://img.shields.io/github/workflow/status/ScratchAddons/website-i18n/Localization%20Update?style=flat-square>
+				<img src=https://img.shields.io/github/actions/workflow/status/ScratchAddons/website-i18n/update-i18n.yml?style=flat-square>
 			</td>
-			<td>↑<br>↑<br>↑<br>↑</td>
-			<td>↓<br>↓<br>↓<br>↓</td>
-			<td>
+			<td rowspan=2>↑<br>↑<br>↑<br>↑</td>
+			<td rowspan=2>↓<br>↓<br>↓<br>↓</td>
+			<td rowspan=2>
 				<b>Source Upload</b>
 				<br>
-				<img src=https://img.shields.io/github/workflow/status/ScratchAddons/website-i18n/Source%20Upload?style=flat-square>
+				<img src=https://img.shields.io/github/actions/workflow/status/ScratchAddons/website-i18n/upload-source.yml?style=flat-square>
+			</td>
+		</tr>
+		<tr align=center>
+			<td>
+				<b>Localization Update (Force)</b>
+				<br>
+				<img src=https://img.shields.io/github/actions/workflow/status/ScratchAddons/website-i18n/update-i18n-force.yml?style=flat-square>
 			</td>
 		</tr>
 		<tr align=center>
@@ -53,3 +60,7 @@
 		</tr>
 	</tbody>
 </table>
+
+## Addons Data
+
+TODO
