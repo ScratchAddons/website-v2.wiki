@@ -93,7 +93,7 @@ Highlights:
 ## `Links`
 Additional links, above the default three links.
 
-``yml
+```yml
 Links:
   Link: https://example.com
   StringKey: ChangelogPage.Links.Something
