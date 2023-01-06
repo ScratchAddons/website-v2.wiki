@@ -19,7 +19,7 @@ author: ScratchCat
 
 - `title`: The title of the post. It could be different from the file name. This will be displayed on the header.
 - `description`: The description of the post. Appears on the index and Google searches.
-- `date`: The date of the post. Date created is recommended. Uses ISO 8601.
+- `date`: The date of the post. Date created is recommended. Use ISO 8601.
 - `author`: The author of the post.
 
 For `title`, `description`, and `author`, any characters are allowed. Wrapping in double quotes is recommended, but most time you will be fine in double quotes.
