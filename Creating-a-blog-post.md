@@ -22,7 +22,7 @@ author: ScratchCat
 - `date`: The date of the post. Date created is recommended. Use ISO 8601.
 - `author`: The author of the post.
 
-For `title`, `description`, and `author`, any characters are allowed. Wrapping in double quotes is recommended, but most time you will be fine in double quotes.
+For `title`, `description`, and `author`, any characters are allowed. Wrapping in double quotes is recommended, but most time you will be fine without double quotes.
 
 Other front matter variables can be used in conjunction with these variables.
 
