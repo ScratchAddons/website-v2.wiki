@@ -8,7 +8,7 @@ Firstly, create a file located inside the `content/blog`. The name of the file c
 
 The basic front matter is as follows.
 
-```
+```yml
 ---
 title: Post title
 description: Something about the post
