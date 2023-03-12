@@ -14,7 +14,7 @@ After waiting for the page entry to appear on Transifex, you should edit the met
 ### Markdown
 
 - Name: `Markdown - [path after the first /]`
-- Tags: `html-content html content`
+- Tags: `markdown content front-matter docs`
 
 ## New kind of resource
 
