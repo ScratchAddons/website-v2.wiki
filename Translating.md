@@ -75,4 +75,4 @@ The website is using these off-site resources for it's translation, and it is li
 2. giscus
 
    This is used for the comments section of select pages. To translate, read [Adding localizations](https://github.com/giscus/giscus/blob/main/CONTRIBUTING.md#adding-localizations) on giscus' CONTRIBUTING.md.  
-   If it is newly added, it will be included in the next site deployment.
+   If it is recently added, it will be included in the next site deployment.
