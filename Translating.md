@@ -2,7 +2,7 @@ This page is written to let you know things related to translating the Scratch A
 
 ## Hosting
 
-All localization files are uploaded to https://github.com/ScratchAddons/website-i18n (later will be called **the i18n repository**), with translatable strings being uploaded to Transifex on https://www.transifex.com/scratch-addons/scratch-addons-website. All translations should be done on the given Transifex link. 
+All localization files are uploaded to https://github.com/ScratchAddons/website-i18n (later will be called **the i18n repository**), with translatable strings being uploaded to Transifex on https://www.transifex.com/scratch-addons/scratch-addons-website. All translations should be done on the mentioned Transifex project. 
 
 The localized strings will be uploaded to the i18n repository, which then triggers the build workflow on https://github.com/ScratchAddons/website-v2 (later will be called **the Hugo repository**). These updates will be done at 00:30 GMT, with an offset of hours depending on traffic.
 
