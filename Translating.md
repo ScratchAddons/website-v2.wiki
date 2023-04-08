@@ -70,7 +70,7 @@ The website is using these off-site resources for it's translation, and it is li
 
 1. Scratch Addons (the extension itself)
 
-   This is used for `addons-data`, which is used on [the addons page](https://scratchaddons.com/addons). Indirectly, the translations are taken from [the Scratch Addons Extension project](https://www.transifex.com/scratch-addons/scratch-addons-website/dashboard/), so translation should be done there.
+   This is used for `addons-data`, which is used on [the addons page](https://scratchaddons.com/addons). Indirectly, the translations are taken from [the Scratch Addons Extension project](https://app.transifex.com/scratch-addons/scratch-addons-website/dashboard/), so translation should be done there.
 
    This will be manually updated on each Scratch Addons release.
 
