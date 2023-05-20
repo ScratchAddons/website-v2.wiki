@@ -45,7 +45,7 @@ The priority of these translations are listed below. Keep in mind that this is j
 
 ### General
 
-1. It is recommended to translate the extension counterpart before coming here. The website is more like a side project.
+1. **It is recommended to translate the extension counterpart before coming here.** The website is more like a side project.
 2. Unlike the extension counterpart, the translation of the website is quite lenient and flexible. [There is no deadline](https://en.wikipedia.org/wiki/Wikipedia:There_is_no_deadline); no need to rush. Start, stop, and continue at any time.
 3. Make sure to not miss any tags. It is recommend to copy the tags before translating it. This will ensure that it will be displayed correctly.
 4. It is recommended to sort by priority and do it from the highest. Also, use the search feature to filter through the available resources. All resources are tagged appropriately.
