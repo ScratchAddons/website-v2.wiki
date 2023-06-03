@@ -11,4 +11,5 @@
   - [Adding new strings](Adding-new-strings)
   - [Updating strings](Updating-strings)
   - [Removing strings](Removing-strings)
+- [Feedback presend warning](Feedback-presend-warning)
 - [Integration status dashboard](Integration-status-dashboard)
