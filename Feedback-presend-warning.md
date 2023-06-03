@@ -8,7 +8,11 @@ To add a warning, do the following steps:
 
 1. Add the relevant i18n key strings on `i18n/en.yml`.
    
-   Inside the `FeedbackPage.PreSendWarning` dictionary, add a dictionary with the key of the warning ID you choose. Inside of this dictionary, add strings with `Heading` and `Description` as the key. In some cases, the dictionary may be adjusted, but the previously mentioned format is recommended. 
+   Inside the `FeedbackPage.PreSendWarning` dictionary, add a dictionary with the key of the warning ID you choose. Inside of this dictionary, add strings with `Heading` and `Description` as the key. In some cases, the dictionary may be adjusted, but the previously mentioned format is recommended.
+
+   The `Heading` string should be short enough, but still convoys the reasoning of the warning being triggered (e.g. if the trigger is related to `themes`, the heading should have `themes` on it, like `Some themes are not working due to a bug.`
+
+   The `Description` string should include additional information related to the warning, such as contexts related to the bug, advices to work around the bug, relevant links, etc. 
 
    Placeholders (e.g. `{{ .Tag1Start }}`) can be added as you wish.
 
