@@ -1,4 +1,4 @@
-The feedback presend warning system is a mechanism that warns the feedback writer before submitting a feedback with a specific RegEx triggers.
+The feedback presend warning system (PSW system) is a mechanism that warns the feedback writer before submitting a feedback with a specific RegEx triggers.
 
 How it works is when the <kbd>Submit</kbd> button is pressed and a RegEx pattern matches the feedback content, a warning will be shown, and the submit button will be disabled for 5 seconds. If 5 seconds have elapsed, and nothing is changed on the content field, the <kbd>Submit</kbd> button can be pressed again and the feedback will be submitted. It is the developer's wish that the user to reconsider sending the feedback when the warning is shown.
 
