@@ -62,9 +62,9 @@ section_site_name: Docs.SectionSiteName
 
 This will set the site name to "Scratch Addons Docs," as defined on the i18n string files.
 
-### `toc_root`
+### `section_root`
 
-Defines the root for the docs navigation. Currently only one page uses it, and may be deprecated soon.
+Defines the root of a section. This is used for the index page of the blog and docs.
 
 ### `toc_title`
 
