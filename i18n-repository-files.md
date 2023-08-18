@@ -13,6 +13,7 @@ This page documents the explanation for the files on [the i18n repository](https
     ├── 📜 contributor-types.yml  # Contributor types
     ├── 📜 html-front.yml         # HTML, front matter
     ├── 📜 hugo-i18n.yml          # Hugo i18n strings
+    ├── 📜 changelog.yml          # Changelog
     └── 📜 static-front.yml       # Front matter (static)*
 ```
 
@@ -67,3 +68,9 @@ The corresponding file is the `addons-data.json`.
 This file includes the contributor types for contributors on the credits page. There are certain differences between here and [the all-contributor type spec](https://allcontributors.org/docs/en/emoji-key), usually for additional types and capitalization.
 
 The corresponding file is the `contributor-types.yml`.
+
+### Changelog (`changelog`)
+
+This file includes the translations of the changelog. Currently, only select strings are allowed to be translated (including, but not limited to, the highlights).
+
+The corresponding file is the `changelog.yml`.
