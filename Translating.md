@@ -40,7 +40,7 @@ The priority of these translations are listed below. Keep in mind that this is j
    HTML, front matter → others  
    Hugo i18n strings → others
 5. Markdown  
-   Contributor types
+   Contributor types  
    Changelog
 
 ## Notes and warnings
