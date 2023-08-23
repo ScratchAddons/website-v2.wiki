@@ -10,11 +10,12 @@ The localized strings will be uploaded to the i18n repository, which then trigge
 
 There are various resources that you can translate on Transifex. The current types of resources that can be translated are listed below.
 
-- Hugo i18n strings (`hugo-i18n`)
-- HTML, content (`html-content`)¹
-- HTML, front matter (`html-front`)
-- Markdown (`markdown`)¹
-- Contributor types (`contributor-types`)
+- [Hugo i18n strings (`hugo-i18n`)](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files#hugo-i18n-strings-hugo-i18n)
+- [HTML, content (`html-content`)](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files#html-content-html-content)¹
+- [HTML, front matter (`html-front`)](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files#html-front-matter-html-front)
+- [Markdown (`markdown`)](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files#markdown-markdown)¹
+- [Contributor types (`contributor-types`)](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files#contributor-types-contributor-types)
+- [Changelog (`changelog`)](https://github.com/ScratchAddons/website-v2/wiki/i18n-repository-files#changelog-changelog)
 
 ¹ This type is separated into multiple resources.  
 
@@ -40,6 +41,7 @@ The priority of these translations are listed below. Keep in mind that this is j
    Hugo i18n strings → others
 5. Markdown  
    Contributor types
+   Changelog
 
 ## Notes and warnings
 
