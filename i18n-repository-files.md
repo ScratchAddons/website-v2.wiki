@@ -73,4 +73,6 @@ The corresponding file is the `contributor-types.yml`.
 
 This file includes the translations of the changelog. Currently, only select strings are allowed to be translated (including, but not limited to, the highlights).
 
+Note that due to the similarity of the strings, you may copy what is translated on the extension. This doesn't mean the translations have to be same and can't be changed in the future; that is allowed. Use https://scratchaddons.github.io/notification-to-highlights/ if you want to see past translations of the notification.
+
 The corresponding file is the `changelog.yml`.
