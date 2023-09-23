@@ -26,4 +26,6 @@ Welcome! This wiki includes useful information for the website.
 
 ## Other links
 
-- [Analytics](https://scratchaddons.com/analytics)
+- [Analytics](https://analytics.scratchaddons.com)
+- [Privacy policy](https://scratchaddons.com/docs/policies/privacy/website)
+- [scratchaddons.org (alias)](https://scratchaddons.org)
