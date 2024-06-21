@@ -11,12 +11,12 @@ These are the sections for the main addon page (`/addons/my-favorite-addon`). Th
 - **Settings**: Explanation of available settings.
 - **Compability**: Information about compability, or browser/OS support.
 - **Future plans**: Future work that will be done.
-- **Known issues**: Known bugs and issues presents, including a link to the issue if necessary. (can be merged to the previous?)
+- **Known issues**: Known bugs and issues presents, including a link to the issue if necessary.
 - **Credit**: Detailed credit/attribution.
-- **Changelog**: List of changes for each addon. Ideally this should be divided per version.
+- **Changelog**: List of changes for each addon. Ideally, this should be divided per version.
 - **Trivia**: Witty notes or interesting things related to the addon.
 - **Gallery**: Videos, screenshots, and other media that can't be included directly on the page.
-- **Related**: Links to related pages. This includes issues, PRs, docs or addon docs page, etc.
+- **Related**: Links to related pages. This includes issues, PRs, docs or other Addon Docs page, etc.
 
 ## Subpages
 
