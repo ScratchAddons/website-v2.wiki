@@ -1,5 +1,7 @@
 Addon Docs is a section under `/addons/` that contains documentation for addons. It is a way for general users to understand the addon, as well as reference for further development of the addon.
 
+Read [#260](https://github.com/ScratchAddons/website-v2/issues/) for the previous discussion regarding the implementation.
+
 ## Sections
 
 These are the sections for the main addon page (`/addons/my-favorite-addon`). These format of sections should be used, and if there isn't any applicable content on one of the sections, it may be skipped, including not writing the heading.
