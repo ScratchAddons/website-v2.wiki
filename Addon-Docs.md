@@ -1,4 +1,4 @@
-Addon Docs is a section under `/addons/` that contains documentation for addons. It is a way for general users to understand the addon, as well as reference for further development of the addon.
+Addon Docs, which is differentiated, but still related, to the general Docs (Scratch Addons Docs),  is a section under `/addons/` that contains documentation for addons. It is a way for general users to learn more about a specific addon, as well as reference for further development of the addon.
 
 Read [#260](https://github.com/ScratchAddons/website-v2/issues/) for the previous discussion regarding the implementation.
 
