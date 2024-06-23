@@ -46,6 +46,7 @@ For example, an addon with the ID `my-favorite-addon` should have at least this 
 ---
 id: my-favorite-addon
 ---
+```
 
 ## Writing Guidelines
 
