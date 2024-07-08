@@ -1,4 +1,4 @@
-Addon Docs, which is differentiated, but still related, to the general Docs (Scratch Addons Docs),  is a section under `/addons/` that contains documentation for addons. It is a way for general users to learn more about a specific addon, as well as reference for further development of the addon.
+**Addon Docs**, which is differentiated, but still related, to the general Docs (Scratch Addons Docs),  is a section under `/addons/` that contains documentation for addons. It is a way for general users to learn more about a specific addon, as well as reference for further development of the addon.
 
 For addons without any subpage, each addon has a main page on `/addons/[addon-id]` and should be written on `/content/addons/[addon-id].md`, later will be called as "main addon page". For example, an addon with the ID `my-favorite-addon` has a main page on `/addons/my-favorite-addon` and is written on `/content/addons/my-favorite-addon.md`. The structure for addons with a subpage is different, so please read the "Subpages" section.
 
@@ -50,7 +50,7 @@ id: my-favorite-addon
 
 ## Writing Guidelines
 
-In general, the pages should be written similar to how Wikipedia articles are written, although there would be further considerations in the future.
+In general, the pages should be written similar to [how Wikipedia articles are written](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style), although there would be further considerations in the future, so following it is not strictly a requirement.
 
 Here are the non-exhaustive guidelines that applies on the Addon Docs as an highlight.
 
