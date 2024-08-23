@@ -8,19 +8,57 @@ Read [#260](https://github.com/ScratchAddons/website-v2/issues/) for the previou
 
 These are the sections for the main addon page. These format of sections should be used, and if there isn't any applicable content on one of the sections, it may be skipped, including not writing the heading.
 
-- **Overview**: Simple explanation describing the addon in general. Probably don't need a specific heading, just like the lead section on Wikipedia.
-- **Background**: Reasoning/rationale/motivation and/or history of the implementation/addition of the addon.
-- **Features**: Explanation of the available features inside the addon.
-- **Usage**: Explanation of how to use the addon.
-- **Settings**: Explanation of available settings.
-- **Compability**: Information about compability, or browser/OS support.
-- **Future plans**: Future work that will be done.
-- **Known issues**: Known bugs and issues presents, including a link to the issue if necessary.
-- **Credit**: Detailed credit/attribution.
-- **Changelog**: List of changes for each addon. Ideally, this should be divided per version.
-- **Trivia**: Witty notes or interesting things related to the addon.
-- **Gallery**: Videos, screenshots, and other media that can't be included directly on the page.
-- **Related**: Links to related pages. This includes issues, PRs, docs or other Addon Docs page, etc.
+### Lead/Overview
+ 
+This section is the lead of the page that contains a simple explanation of the addon in general. This is similar to the lead section on Wikipedia, including the fact that it doesn't require a specific heading.
+
+### Background
+
+This section describes the background of the addon. Generally, it should include why the addon is made (reasoning/rationale/motivation) and the general history of the changes made to the addon (specifics should be made on the Changelog section).
+
+### Features
+
+This section includes explanations of the available features that are implemented in the addon. As the general nature of the addons is atomic (can't be divided into multiple addons anymore), subheadings are not required. For large addons that can be divided into multiple, it is recommended to add subheadings.
+
+### Usage
+
+This section includes guides/explanations on how to use the addon. 
+
+### Settings
+
+This section includes what settings that can be configured via the Settings page. It should have subheadings for each available settings. Not to be confused with the Features section.
+
+### Compability
+
+This section includes any important compability information with other addons or specific browser or operating system. Availability on other forks are allowed.
+
+### Future plans
+
+This section includes future work that may or will be done. Ideally, this should be linked to the related issue on GitHub.
+
+### Known issues
+
+This section includes issues, including bugs, enhancements, etc that are known and will be fixed/implemented in the future. Ideally, this should be linked to the related issue on GitHub.
+
+### Credit
+
+This section includes any past and present contributors, including a description of what each contributor did.
+
+### Changelog
+
+This section includes a list of changes of each addon. Each item of the list (not including subitems) is one version. It is ordered chronologically, where the older versions are earlier on the list.
+
+### Trivia
+
+This section includes witty notes or interesting things related to the addon.
+
+### Gallery
+
+This section includes videos, screenshots, and other media that can't be included directly on the page.
+
+### Related
+
+This section includes links to related pages. This includes issues, PRs (that are not covered on previous sections), docs or other Addon Docs page, etc.
 
 ## Subpages
 
@@ -47,6 +85,9 @@ For example, an addon with the ID `my-favorite-addon` should have at least this 
 id: my-favorite-addon
 ---
 ```
+
+> [!WARNING]
+> The front matter for subpages should follow the ones on the Docs. This haven't been tested, though. Your mileage may vary.
 
 ## Writing Guidelines
 
