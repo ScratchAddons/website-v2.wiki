@@ -74,7 +74,7 @@ An example is as follows.
   - Usage (from a longer section, for a very lengthy usage explanation)
   - Design (a technical documentation, including design considerations)
 
-## Front Matter
+## Front matter
 
 Due to limitations, at least `id` should be put in the main addon page, which will include the addon ID and should be the same as what is made on the path. 
 
@@ -89,7 +89,7 @@ id: my-favorite-addon
 > [!WARNING]
 > The front matter for subpages should follow the ones on the Docs. This haven't been tested, though. Your mileage may vary.
 
-## Writing Guidelines
+## Writing guidelines
 
 In general, the pages should be written similar to [how Wikipedia articles are written](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style), although there would be further considerations in the future, so following it is not strictly a requirement.
 
